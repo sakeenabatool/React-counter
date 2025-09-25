@@ -8,14 +8,8 @@ function App() {
   //let counter = 15;
   const addValue = () => {
     setCounter((prevCounter) => prevCounter + 1);
-    setCounter((prevCounter) => prevCounter + 1);
-    setCounter((prevCounter) => prevCounter + 1);
-    setCounter((prevCounter) => prevCounter + 1);
   };
   const removeValue = () => {
-    setCounter((prevCounter) => prevCounter - 1);
-    setCounter((prevCounter) => prevCounter - 1);
-    setCounter((prevCounter) => prevCounter - 1);
     setCounter((prevCounter) => prevCounter - 1);
   };
   return (
