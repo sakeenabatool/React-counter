@@ -1,16 +1,38 @@
-# React + Vite
+📌 Project Title
+React Counter App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 About the Project
+This is a simple React counter app built with Vite.
+It demonstrates React basics like:
+useState hook
+Functional updates
+Event handling
+Component rendering
 
-Currently, two official plugins are available:
+🖼️ Screenshot
+<img width="1050" height="683" alt="image" src="https://github.com/user-attachments/assets/e2985625-4955-446d-b825-ca394e48108d" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+⚙️ Features
+1Increase counter by +4 with one button click
+Decrease counter by -1
+State updates handled with React’s functional updater
 
-## React Compiler
+📂 Project Setup
+1️⃣ Clone the repository
+git clone https://github.com/your-username/react-counter.git
+cd react-counter
+2️⃣ Install dependencies
+npm install
+3️⃣ Run the development server
+npm run dev
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Then open http://localhost:5173
+ in your browser.
 
-## Expanding the ESLint configuration
+🔮 Future Improvements
+Add reset button
+Style with Tailwind CSS
+Deploy on GitHub Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👩‍💻 Author
+Sakeena Batool
